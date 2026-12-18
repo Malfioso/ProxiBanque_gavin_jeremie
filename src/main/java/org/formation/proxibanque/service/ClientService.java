@@ -1,4 +1,9 @@
 package org.formation.proxibanque.service;
 
-public class ClientService {
+import org.formation.proxibanque.entity.Client;
+
+import java.util.List;
+
+public interface ClientService {
+    List<Client> findAll();
 }
