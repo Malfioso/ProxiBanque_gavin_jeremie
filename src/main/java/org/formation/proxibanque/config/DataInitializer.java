@@ -8,6 +8,7 @@ import org.springframework.stereotype.Component;
 
 import java.util.List;
 
+//section generé par IA pour tester le CRUD
 @Component
 @RequiredArgsConstructor
 public class DataInitializer implements CommandLineRunner {

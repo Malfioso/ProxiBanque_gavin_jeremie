@@ -7,6 +7,7 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
+//entity Client, that class will be translate by JPA to create the database Client with its field
 @Entity
 @Getter
 @Setter
